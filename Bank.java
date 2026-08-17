@@ -1,0 +1,33 @@
+class Bank {
+    String bankName;
+    int userId;
+    String userName;
+    long accountNumber;
+    String accountType;
+    double balance;
+
+    void displayBankDetails() {
+        System.out.println("Bank Name: " + bankName);
+    }
+
+    void displayUserDetails() {
+        System.out.println("User ID: " + userId);
+        System.out.println("User Name: " + userName);
+    }
+
+    void displayAccountDetails() {
+        System.out.println("Account Number: " + accountNumber);
+        System.out.println("Account Type: " + accountType);
+        System.out.println("Balance: " + balance);
+    }
+
+    String accountSummary() {
+        String summary = "Bank Name: " + bankName + ", User Name: " + userName + ", Account Number: " + accountNumber + ", Account Type: " + accountType + ", Balance: " + balance;
+        return summary;
+    }
+
+    boolean hasMinimumBalance(double minimumBalance) {
+        boolean result = balance >= minimumBalance;
+        return result;
+    }
+}
