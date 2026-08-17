@@ -6,6 +6,21 @@ class Bank {
     String accountType;
     double balance;
 
+    Bank(
+            String bankName,
+            int userId,
+            String userName,
+            long accountNumber,
+            String accountType,
+            double balance) {
+        this.bankName = bankName;
+        this.userId = userId;
+        this.userName = userName;
+        this.accountNumber = accountNumber;
+        this.accountType = accountType;
+        this.balance = balance;
+    }
+
     void displayBankDetails() {
         System.out.println("Bank Name: " + bankName);
     }
@@ -22,7 +37,8 @@ class Bank {
     }
 
     String accountSummary() {
-        String summary = "Bank Name: " + bankName + ", User Name: " + userName + ", Account Number: " + accountNumber + ", Account Type: " + accountType + ", Balance: " + balance;
+        String summary = "Bank Name: " + bankName + ", User Name: " + userName + ", Account Number: " + accountNumber
+                + ", Account Type: " + accountType + ", Balance: " + balance;
         return summary;
     }
 
